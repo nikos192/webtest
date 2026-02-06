@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven - Your Local Cafe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">☕ Brew Haven</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Brew Haven</h1>
+            <p>Your cozy corner for the perfect coffee experience</p>
+            <button class="cta-button" onclick="scrollToMenu()">View Menu</button>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-grid">
+                <!-- Coffee -->
+                <div class="menu-category">
+                    <h3>☕ Coffee</h3>
+                    <div class="menu-item">
+                        <div class="item-name">Espresso</div>
+                        <div class="item-price">$2.50</div>
+                        <p>Single shot of rich, bold espresso</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Cappuccino</div>
+                        <div class="item-price">$4.50</div>
+                        <p>Espresso with steamed milk and foam</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Latte</div>
+                        <div class="item-price">$4.75</div>
+                        <p>Smooth espresso with creamy steamed milk</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Americano</div>
+                        <div class="item-price">$3.50</div>
+                        <p>Espresso shots with hot water</p>
+                    </div>
+                </div>
+
+                <!-- Pastries -->
+                <div class="menu-category">
+                    <h3>🥐 Pastries</h3>
+                    <div class="menu-item">
+                        <div class="item-name">Croissant</div>
+                        <div class="item-price">$3.50</div>
+                        <p>Fresh, buttery French pastry</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Blueberry Muffin</div>
+                        <div class="item-price">$4.00</div>
+                        <p>Homemade with fresh blueberries</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Chocolate Donut</div>
+                        <div class="item-price">$2.75</div>
+                        <p>Glazed chocolate donut</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Cinnamon Roll</div>
+                        <div class="item-price">$4.25</div>
+                        <p>Soft and sweet with icing</p>
+                    </div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-category">
+                    <h3>🥤 Other Drinks</h3>
+                    <div class="menu-item">
+                        <div class="item-name">Iced Coffee</div>
+                        <div class="item-price">$3.75</div>
+                        <p>Chilled coffee over ice</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Hot Chocolate</div>
+                        <div class="item-price">$3.50</div>
+                        <p>Rich and creamy chocolate</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Matcha Latte</div>
+                        <div class="item-price">$5.00</div>
+                        <p>Green tea with steamed milk</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-name">Smoothie Bowl</div>
+                        <div class="item-price">$6.50</div>
+                        <p>Fresh fruit smoothie with toppings</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Brew Haven</h2>
+                <p>At Brew Haven, we believe that coffee is more than just a beverage—it's an experience. Since 2015, we've been committed to serving expertly crafted coffee and freshly baked pastries in a warm, welcoming environment.</p>
+                <p>Our baristas are trained to perfection, and our beans are sourced from fair-trade suppliers around the world. Whether you're catching up with friends, working on your laptop, or just looking for a peaceful retreat, Brew Haven is your perfect destination.</p>
+                <div class="features">
+                    <div class="feature">
+                        <h4>Quality Coffee</h4>
+                        <p>Sourced from ethical, fair-trade suppliers</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Fresh Pastries</h4>
+                        <p>Baked fresh daily by our talented bakers</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Cozy Atmosphere</h4>
+                        <p>The perfect place to relax and connect</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Hours</h3>
+                    <p>Monday - Friday: 6:00 AM - 8:00 PM</p>
+                    <p>Saturday - Sunday: 7:00 AM - 9:00 PM</p>
+                </div>
+                <div class="contact-info">
+                    <h3>Location</h3>
+                    <p>123 Coffee Street</p>
+                    <p>Brew City, BC 12345</p>
+                </div>
+                <div class="contact-info">
+                    <h3>Contact</h3>
+                    <p>Phone: (555) 123-4567</p>
+                    <p>Email: hello@brewhaven.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Brew Haven. All rights reserved. ☕</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
